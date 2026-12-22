@@ -25,7 +25,7 @@
   a:focus-visible { outline:3px solid var(--rouge); outline-offset:3px; }
 
   /* ---------- feuille ---------- */
-  .feuille { position:relative; max-width:920px; margin:0 auto; background:var(--papier); padding:210px 46px 56px; transform:rotate(-.25deg);
+  .feuille { position:relative; max-width:920px; margin:0 auto; background:var(--papier); padding:236px 46px 56px; transform:rotate(-.25deg);
     box-shadow:0 1px 0 #fff4 inset, 0 2px 3px #0006, 0 14px 30px #000a, 0 40px 70px #0008;
     clip-path:polygon(0 .3%,8% 0,19% .25%,33% 0,47% .2%,61% 0,76% .3%,90% 0,100% .2%,99.8% 22%,100% 48%,99.7% 74%,100% 99.7%,88% 100%,70% 99.75%,52% 100%,34% 99.8%,17% 100%,0 99.8%,.25% 74%,0 50%,.3% 24%); }
   .feuille::before { content:""; position:absolute; inset:0; background:var(--froisse); background-size:900px 1300px; mix-blend-mode:multiply; opacity:.55; pointer-events:none; z-index:0; }
@@ -140,6 +140,7 @@
         <li><b>Pays</b> Côte d'Ivoire</li>
         <li><b>Base</b> Python, JavaScript</li>
         <li><b>Contact</b> <a href="https://t.me/jeuneroi120">Telegram @jeuneroi120</a></li>
+        <li><b>WhatsApp</b> <a href="https://wa.me/22555753213">Écrire sur WhatsApp</a></li>
         <li><b>Langue</b> Français</li>
       </ul>
     </div>
@@ -156,7 +157,14 @@
     <section aria-label="Projets">
       <h2><span class="surl">Projets</span></h2>
       <div class="frise">
-        <article class="etape actuel">
+                <article class="etape actuel">
+          <h3>WinIA API</h3>
+          <p class="meta">2026 · Python, API REST, base de données, paiement</p>
+          <p><span class="q">Problème.</span> Les données sportives sont dispersées, et chaque appli doit les récupérer seule.</p>
+          <p><span class="q">Fait.</span> Une plateforme d'API : un client s'inscrit, achète une clé d'accès et interroge les données de plusieurs sports (tennis, football, basket, hockey, volley). Espace client, paiement en ligne, administration protégée par double authentification et journal de sécurité.</p>
+          <p><span class="q">État.</span> Fonctionne en local. L'hébergement en ligne est suspendu pour le moment. C'est cette API qui alimente WinIA Tennis.</p>
+        </article>
+        <article class="etape">
           <h3>WinIA Tennis</h3>
           <p class="meta">2026 · Python, API, modèle statistique</p>
           <p><span class="q">Problème.</span> Choisir un pari de tennis demande de croiser cotes, surface et forme des joueurs.</p>
@@ -217,6 +225,7 @@
       </div>
 
       <p class="contact"><a href="https://t.me/jeuneroi120"><span class="surl">Écris-moi sur Telegram</span></a></p>
+      <p class="contact" style="margin-top:16px"><a href="https://wa.me/22555753213"><span class="surl">ou sur WhatsApp</span></a></p>
     </aside>
   </div>
 </main>
